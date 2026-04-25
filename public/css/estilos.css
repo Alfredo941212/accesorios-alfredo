@@ -1,0 +1,93 @@
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: linear-gradient(180deg, #0e0217 0%, #180f2a 45%, #191127 100%);
+}
+
+.glass {
+    background: rgba(15, 23, 42, 0.7);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.shadow-neon {
+    box-shadow: 0 0 18px rgba(59, 130, 246, 0.25);
+}
+
+.scroll-reveal {
+    opacity: 0;
+    transform: translateY(28px);
+    transition: all 0.75s ease;
+}
+
+.scroll-reveal.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.product-card:hover .product-img {
+    transform: scale(1.06);
+}
+
+.product-img {
+    transition: transform 0.35s ease;
+}
+
+.hero-bg {
+    background:
+        radial-gradient(circle at top right, rgba(59,130,246,0.18), transparent 25%),
+        radial-gradient(circle at bottom left, rgba(6,182,212,0.12), transparent 20%);
+}
+
+.hero-slide-1 {
+    background:
+        linear-gradient(180deg, rgba(2,6,23,0.1), rgba(2,6,23,0.9)),
+        url('https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1200&q=80');
+    background-size: cover;
+    background-position: center;
+}
+
+.hero-slide-2 {
+    background:
+        linear-gradient(180deg, rgba(2,6,23,0.1), rgba(2,6,23,0.9)),
+        url('https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=1200&q=80');
+    background-size: cover;
+    background-position: center;
+}
+
+.hero-slide-3 {
+    background:
+        linear-gradient(180deg, rgba(2,6,23,0.1), rgba(2,6,23,0.9)),
+        url('https://images.unsplash.com/photo-1489824904134-891ab64532f1?auto=format&fit=crop&w=1200&q=80');
+    background-size: cover;
+    background-position: center;
+}
+
+.blog-1 {
+    background-image: url('https://images.unsplash.com/photo-1507136566006-cfc505b114fc?auto=format&fit=crop&w=900&q=80');
+}
+
+.blog-2 {
+    background-image: url('https://images.unsplash.com/photo-1511919884226-fd3cad34687c?auto=format&fit=crop&w=900&q=80');
+}
+
+.blog-3 {
+    background-image: url('https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&w=900&q=80');
+}
+
+@keyframes slideInRight {
+    0% {
+        opacity: 0;
+        transform: translateX(40px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+.animate-slide-in {
+    animation: slideInRight 0.55s ease forwards;
+}
